@@ -71,7 +71,8 @@ def test_settings_persist_and_defaults(tmp_path):
 
 
 def test_legacy_json_settings_are_migrated(tmp_path, monkeypatch):
-    monkeypatch.setenv("XDG_DATA_HOME", str(tmp_path))
+    monkeypatch.setenv("XDG_DATA_HOME", str(tmp_path))  # Linux / macOS
+    monkeypatch.setenv("APPDATA", str(tmp_path))        # Windows
     d = tmp_path / "MediFlow"; d.mkdir()
     (d / "settings.json").write_text(json.dumps({"theme": "light"}))
     assert Settings().get("theme") == "light"
