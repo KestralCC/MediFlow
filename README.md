@@ -1,7 +1,7 @@
 <h1 align="center">MediFlow</h1>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/LOGO-ID" alt="MediFlow Logo" width="160">
+  <img src="https://github.com/user-attachments/assets/ef1eabdd-09c0-46a5-aff2-28c9c9522e1a" alt="MediFlow Logo" width="160">
 </p>
 
 <h3 align="center">Convert and compress video, audio and images, right on your own PC.</h3>
